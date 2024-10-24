@@ -19,7 +19,15 @@ This wiki provides a reference/lookup for game data and features that were chang
 - [Location data](https://github.com/Dechrissen/poke-solus-rgb/tree/master/data/wild/maps) (view the file for a specific map in this directory)
 - [Previously unobtainable Pokémon](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/FEATURES.md#previously-unobtainable-pok%C3%A9mon)
 
+### Post-game content
+- [Professor Oak battle](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/FEATURES.md#prof-oak-battle)
+
 ### Visual changes
 - [Battle sprites](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/FEATURES.md#battle-sprites)
 - [Overworld sprites](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/FEATURES.md#overworld-sprites)
 - [Battle HUD updates](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/FEATURES.md#battle-hud-updates)
+
+## Miscellaneous
+
+- [Testimonials](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/TESTIMONIALS.md)
+- [RomhackPlaza page](https://romhackplaza.org/romhacks/pokemon-solus-rgb-game-boy/)
