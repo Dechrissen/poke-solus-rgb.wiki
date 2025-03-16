@@ -16,7 +16,7 @@ This wiki provides a reference/lookup for game data and features that were chang
 - [Vanilla bugfixes](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/FEATURES.md#vanilla-bugfixes)
 
 ### Pokémon availability changes
-- [Location data](https://github.com/Dechrissen/poke-solus-rgb/tree/master/data/wild/maps) (view the file for a specific map in this directory)
+- [Wild Pokémon location data](https://github.com/Dechrissen/poke-solus-rgb/tree/master/data/wild/maps) (view the file for a specific map in this directory)
 - [Previously unobtainable Pokémon](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/FEATURES.md#previously-unobtainable-pok%C3%A9mon)
 
 ### Post-game content
