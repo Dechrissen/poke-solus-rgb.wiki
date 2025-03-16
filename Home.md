@@ -31,3 +31,4 @@ This wiki provides a reference/lookup for game data and features that were chang
 
 - [Testimonials](https://github.com/Dechrissen/poke-solus-rgb/blob/master/docs/TESTIMONIALS.md)
 - [RomhackPlaza page](https://romhackplaza.org/romhacks/pokemon-solus-rgb-game-boy/)
+- [Solus Discord](https://discord.gg/YTxu5uM7r6)
